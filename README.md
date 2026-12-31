@@ -10,16 +10,9 @@
  
 ---
  
-## `$ cat about.yaml`
+## `$ cat what-i-do.md`
  
-```yaml
-name: Sachin
-role: DevOps & Cloud Enthusiast
-education: MCA (Cloud Computing & DevOps), Chandigarh University
-location: Chandigarh, India
-focus: [Kubernetes, CI/CD, Infrastructure as Code, Observability]
-goal: Build testable, observable and scalable software
-```
+I enjoy automating the path from code to production, with pipelines that build, scan and deploy applications. My projects have involved running containerized apps on Kubernetes with autoscaling, adding security checks into CI/CD, and making services observable through metrics and traces. I'm looking to learn from senior engineers and grow in cloud native distributed systems.
  
 ---
  
